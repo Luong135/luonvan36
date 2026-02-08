@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body><style type="text/css">
+     body{
+        background-color:#00CC33; /* đỏ đô */
+        font-family: verdana;
+    }
+    .fs{ font-size: 0px;}
+	.init{margin: 20px; 
+        padding: 10px; 
+        border-style: solid;
+          
+        border-radius: 0px;
+        font-family: verdana;
+        font-size: 20px;;
+    }
+    
+    .header {
+      display: flex;
+      color: red;
+      align-items: center;
+      border-radius: 8px;
+      /*box-shadow: 0 0 8px;*/
+    }
+    .logo {
+      flex: 1;
+      text-align: center;
+    }
+    .logo img {
+      max-height: 120px;
+    }
+    .title {
+      flex: 3;
+      font-size: 30px;
+      font-weight: bold;
+      color: blueviolet;
+      text-align: center;
+    }
+
+     /* Định dạng cho thanh menu */
+        nav {
+               background:linear-gradient(90deg,#11998e,#38ef7d);
+            overflow: hidden;
+            margin: 20px;
+            justify-content: center;
+            display: flex;
+            /*justify-content: space-between; */ /* Giãn đều nhau */
+            /*flex-grow: 1; */
+        }
+            
+
+    /* Định dạng cho các liên kết trong menu */
+        nav a {
+            float: left;
+            display: block;
+            color: yellow;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+        }
+
+    /* Hiệu ứng khi di chuột vào liên kết trong menu */
+        nav a:hover {
+            background-color: yellow;
+            color: red;
+        }
+
+    /* Định dạng menu con */
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+        .dropdown .dropbtn {
+            font-size: 16px;  
+            border: none;
+            outline: none;
+            color: yellow;
+            padding: 14px 16px;
+            background-color: inherit;
+            font-family: inherit;
+            margin: 0;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: lightskyblue;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        /* CSS link trong menu con */
+        .dropdown-content a {
+            float: none;
+            color: blue;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+    /* Hiệu ứng khi di chuột vào liên kết trong menu */
+        .dropdown-content a:hover {
+            background-color: #ddd;
+            color: red;
+            background-color: yellow;
+            color: red;
+        }
+        
+       .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+    .main {margin: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      padding: 10px;
+      gap: 20px; /* Giãn khoảng cách giữa các ô */
+    }
+
+    .box {
+      flex: 1 1 calc(50% - 30px);
+      padding: 10px;
+      border: 1px solid blue;
+      box-sizing: border-box;
+      background-color: lightyellow;
+      border-radius:12px;
+    }
+
+    /* Chân trang */
+    .footer{color: violet;
+        border-radius: 10px;
+        padding: 20px;
+    }
+    
+    h1{color: blue; font-family: tahoma;}
+</style>
+
+<body>
+
+<div class="init header">
+  <div class="logo">
+    <img src="ntu.png" style="width:140px; height:auto;" >
+  </div>
+  <div class="title">
+    BOM NGUYÊN TỬ
+
+  </div>
+</div>
+
+	
+<!-- Thanh menu -->
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a> 
+      
+        <!-- Menu Dịch vụ có menu con -->
+        <div class="dropdown" class="box" ,  style="text-align:center; margin-bottom:10px;">
+            <button class="dropbtn" >Lựa chọn</button>
+            <div class="dropdown-content">
+                <a href="#sub1"> Giới Thiệu Chung </a>
+                <a href="#sub2"> Ảnh </a>
+                <a href="#sub3"> Âm Thanh </a>
+                <a href="#sub3"> Video </a>
+                
+            </div>
+        </div>
+        <a href="#contact">Liên hệ</a>
+        <a href="thanhvien.html" target="_blank">Về chúng tôi</a>
+        <a href="https://ngoccs.edu.vn" target="_blank">Người hướng dẫn</a>
+    </nav>
+
+		
+	<div class="main">
+	
+        <div class="box",class="box" ,  style="text-align:center; margin-bottom:10px;">
+            <h1> 💥 GIỚI THIỆU 💥 </h1>
+             <!-- ẢNH Ở Dưới -->
+    <img src="Oppenheimer.jpg" width="400" height="250" style="
+        border-radius:12px;
+        border:3px solid #ffd700;
+        box-shadow:0 4px 12px rgba(0,0,0,0.3);
+        margin-bottom:15px;
+    ">
+            <table>
+                
+            <tr style="font-style: italic;"> <td width="500">    
+           <p  ,  style="text-align:center; margin-bottom:0px;"> Bom nguyên tử là vũ khí hạt nhân giải phóng năng lượng cực lớn từ phản ứng hạt nhân, có thể phá hủy cả thành phố và gây hậu quả phóng xạ lâu dài; từng được sử dụng năm 1945 và nay chủ yếu đóng vai trò răn đe. </p>
+
+<p   style="text-align:center; margin-bottom:10px;" >J. Robert Oppenheimer (1904–1967) là một nhà vật lý lý thuyết người Mỹ, nổi tiếng nhất với vai trò Giám đốc khoa học của Dự án Manhattan trong Thế chiến II – chương trình đã chế tạo bom nguyên tử đầu tiên trên thế giới. Vì vậy, ông thường được gọi là “cha đẻ của bom nguyên tử”.
+</p> <br>         
+                     
+            </td>
+            <td>
+               
+
+               
+        </tr>
+    </table>
+            <p style="color: red;"> <em> Oppenheimer </em>
+        </div>
+        <div class="box" ,  style="text-align:center; margin-bottom:10px;">
+            <h1> 🚀1 số hình ảnh🚀 </h1>
+            <img src="lo.jpg" alt="1" width="200" height="300">
+            <img src="elec.jpg" alt="2" width="200" height="300">
+            <img src="bom.jpg" alt="3" width="200" height="300">
+            <img src="3.jpg" alt="4" width="200" height="300">
+        </div>
+        <div class="box" ,  style="text-align:center; margin-bottom:10px;">
+            <h1> 🎆 Sức Mạnh Bom NT 🎆 </h1>
+           <p> <audio controls>
+  <source src="sm.mp3" type="audio/mpeg">
+  <p  style="
+    font-style:italic;
+    line-height:1.6;
+    color:#33CCFF;
+    text-align:justify;
+">  Bom nguyên tử có sức mạnh tương đương hàng chục nghìn tấn TNT, đủ phá hủy cả một thành phố và để lại bức xạ nguy hiểm lâu dài  </p>
+</audio></p>
+        </div>
+        <div class="box">
+            <h1  style="text-align:center; margin-bottom:10px;"> Nổ</h1>
+           <video width="640" height="360" controls>
+    <source src="no2hondai.mp4" type="video/mp4">
+    
+</video>
+        </div>
+    
+
+	</div>
+	   
+    <div class="init" style="background-color:lightskyblue; box-shadow: 0 0 8px;">
+         <h2 style="text-align:center; color:#b22222;">
+       Góp 
+    </h2>
+    <form action="skibidi.html" method="get">
+
+        <label style="font-weight:bold; color:#8b0000;">Tên</label>
+        <input type="text" name="ten" style="
+            width:100%;
+            margin-top:2px;
+            padding:0px;
+            border-radius:6px;
+            border:1px solid #ccc;
+        ">
+
+        <label style="font-weight:bold; color:#8b0000; margin-top:12px; display:block;">
+            Email
+        </label>
+        <input type="text" name="email" style="
+            width:100%;
+            margin-top:6px;
+            padding:0px;
+            border-radius:6px;
+            border:1px solid #ccc;
+        ">
+
+        <label style="font-weight:bold; color:#8b0000; margin-top:12px; display:block;">
+            Góp ý
+        </label>
+        <textarea name="gopy" rows="4" style="
+            width:100%;
+            margin-top:6px;
+            padding:0px;
+            border-radius:6px;
+            border:1px solid #ccc;
+            resize:none;
+        "></textarea>
+
+        <button type="submit" style="
+            width:100%;
+            margin-top:18px;
+            padding:10px;
+            background:green;
+            border:none;
+            border-radius:20px;
+            font-size:16px;
+            font-weight:bold;
+            
+            cursor:pointer;
+        ">
+          Click Here
+        </button>
+
+    </form>
+
+
+    
+    </div>
+
+	<div class="init footer"> 
+		<div style="color: red;"> ©️ NHÓM/TÁC GIẢ: Lương Văn </div>
+		<div style="color: blue;"> 📧 Địa chỉ: Lớp 12A3 - THPT NBK - Gia Lai </div>
+        <div style="color: violet;"> 📧 Email: 36luonvan69.com </div>
+
+	</div>
+</body>
+</html>
